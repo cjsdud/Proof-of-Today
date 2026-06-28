@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="오늘의 증거">
+  <rect width="512" height="512" rx="112" fill="#16263D" />
+  <circle cx="256" cy="232" r="92" fill="none" stroke="#B8E36A" stroke-width="20" />
+  <path d="M214 232 l28 30 l58 -66" fill="none" stroke="#B8E36A" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="176" y="356" width="160" height="20" rx="10" fill="#F7F6F1" opacity="0.85" />
+</svg>
