@@ -78,6 +78,30 @@ npm run preview  # 빌드 결과 미리보기
 
 ---
 
+## Vercel 배포법
+
+저장소에 `vercel.json` 이 포함되어 있어 프레임워크(Vite)·빌드·SPA 라우팅이 자동 적용됩니다.
+
+### 방법 A — 대시보드 (권장)
+
+1. [vercel.com](https://vercel.com) → **Add New… → Project**
+2. 이 저장소를 **Import** 합니다.
+3. Framework Preset 이 **Vite** 로 자동 감지됩니다. 그대로 **Deploy** 를 누릅니다.
+   - Build Command: `npm run build` · Output Directory: `dist` (자동 입력)
+4. 배포가 끝나면 `https://<프로젝트명>.vercel.app` 에서 열립니다.
+
+### 방법 B — CLI
+
+```bash
+npm i -g vercel     # 최초 1회
+vercel              # 미리보기 배포
+vercel --prod       # 프로덕션 배포
+```
+
+> `vercel.json` 의 `rewrites` 규칙이 모든 경로를 `/index.html` 로 보내 SPA 라우팅을 처리합니다.
+
+---
+
 ## 프로젝트 구조
 
 ```
